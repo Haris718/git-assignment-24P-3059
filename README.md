@@ -10,3 +10,10 @@
 ## Description
 
 This repository contains my Version Control with Git and GitHub assignment.
+
+## How to run
+
+Compile the Java files:
+
+```bash
+javac Student.java GradeTracker.java
